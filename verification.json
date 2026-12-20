@@ -1,0 +1,10 @@
+{
+  "slug": "database-design",
+  "lessons": 30,
+  "modules": 10,
+  "nodeTests": 8,
+  "executionChecks": 128,
+  "sourceHash": "556af747b8433445ba730a6fb3b41748589ea0b9d9069b35a11832eebee6abc7",
+  "status": "passed",
+  "runtime": "Pyodide 0.27.7"
+}
